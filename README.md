@@ -11,7 +11,7 @@
 <table align="center">
   <tr>
     <td align="center"><b>69</b><br><sub>países con lo más escuchado del día<br>countries with today's top songs</sub></td>
-    <td align="center"><b>12</b><br><sub>temas, y los que tú crees<br>themes, plus the ones you make</sub></td>
+    <td align="center"><b>34</b><br><sub>temas, y los que tú crees<br>themes, plus the ones you make</sub></td>
     <td align="center"><b>5</b><br><sub>calidades de audio<br>audio qualities</sub></td>
     <td align="center"><b>6</b><br><sub>bandas de ecualizador<br>equalizer bands</sub></td>
     <td align="center"><b>4</b><br><sub>sistemas<br>systems</sub></td>
@@ -54,9 +54,10 @@
 - **Sincronizar listas:** guarda una playlist y Auxer descarga solo las canciones que le falten
 - **Descargas que se retoman:** se cancelan, se reintentan y siguen pendientes aunque cierres la app
 - **Sonido:** ecualizador de seis bandas con ajustes listos, volumen parejo, mezcla de hasta 12 segundos entre canciones, y efectos: slowed + reverb, nightcore, concierto o tu propia velocidad
-- **A tu gusto:** 12 temas claros y oscuros, el color que quieras, tu foto de fondo y cinco tamaños de interfaz; el icono cambia con el tema, y tus temas se comparten como un archivo
+- **Tienda:** 22 temas y 16 sonidos gratis que se ponen con un toque; si haces uno bueno, lo publicas para los demás
+- **A tu gusto:** 12 temas claros y oscuros de base, el color que quieras, tu foto de fondo y cinco tamaños de interfaz; el icono cambia con el tema, y tus temas se comparten como un archivo
 - **Mini reproductor:** una ventanita siempre visible en la computadora
-- **Desde el celular:** prendes el control en Ajustes, escaneas el código y manejas la música de la computadora por WiFi
+- **Desde el celular:** prendes el control en Ajustes, escaneas el código y manejas la música de la computadora por WiFi; en Android, esa misma página pasa tus playlists de la computadora al celular
 - **En Android:** sigue sonando con la pantalla apagada y se controla desde las notificaciones o con el widget; deslizas para cambiar de canción, compartes con un toque y, si quieres, descargas solo con WiFi
 - **Tu resumen del mes:** minutos, canciones y artistas que más escuchaste
 - **Temporizador para dormir:** 15, 30, 45 o 60 minutos
@@ -144,6 +145,10 @@ Es la versión menos probada: si algo falla, cuéntanos.
 
 **¿Una búsqueda no da resultados?** YouTube a veces limita las búsquedas por un rato. Auxer te avisa; prueba más tarde.
 
+**¿Cómo paso mis playlists de la PC al celular?** En la PC, Ajustes > Celular, prende el control y escanea el código con la cámara. En la página que se abre, toca **Traer mis playlists a este celular**. Los dos tienen que estar en la misma WiFi. También pasan tus temas y tus sonidos.
+
+**¿Cómo publico un tema o un sonido?** Crea el tema en Ajustes > Apariencia o guarda el sonido en Ajustes > Sonido, y toca **Publicar**. Se abre una propuesta en GitHub, que necesita cuenta; la revisamos y aparece en la tienda.
+
 **¿Dónde guarda mis cosas?** En Windows, en `%APPDATA%\Auxer`. En Linux y Mac, en la carpeta de datos de tu usuario. En Android, dentro de la app.
 
 **¿Cómo la desinstalo?** En Windows, Configuración > Aplicaciones > Aplicaciones instaladas > Auxer > Desinstalar. Tu música y tus ajustes quedan por si vuelves.
@@ -183,9 +188,10 @@ The app is in Spanish for now.
 - **Sync lists:** save a playlist and Auxer downloads only the songs that are missing
 - **Downloads that resume:** cancel them, retry them, and they stay pending even if you close the app
 - **Sound:** six-band equalizer with presets, even volume, up to 12 seconds of crossfade, and effects: slowed + reverb, nightcore, concert or your own speed
-- **Your look:** 12 light and dark themes, any color, your own background picture and five interface sizes; the icon changes with the theme, and your themes are shared as a file
+- **Store:** 22 free themes and 16 sounds you put on with a tap; if you make a good one, you publish it for everyone
+- **Your look:** 12 built-in light and dark themes, any color, your own background picture and five interface sizes; the icon changes with the theme, and your themes are shared as a file
 - **Mini player:** a small always-on-top window on the computer
-- **From your phone:** turn the remote on in Settings, scan the code and control the computer's music over WiFi
+- **From your phone:** turn the remote on in Settings, scan the code and control the computer's music over WiFi; on Android, that same page brings your playlists from the computer to the phone
 - **On Android:** it keeps playing with the screen off and is controlled from the notifications or the widget; swipe to change songs, share with a tap and, if you want, download only over WiFi
 - **Your month in review:** minutes, songs and artists you played the most
 - **Sleep timer:** 15, 30, 45 or 60 minutes
@@ -272,6 +278,10 @@ It is the least tested version: if something fails, tell us.
 **Are the lyrics early or late?** Use **–** and **+** on the song screen. Auxer remembers it for that song.
 
 **A search gives no results?** YouTube sometimes limits searches for a while. Auxer tells you; try again later.
+
+**How do I move my playlists from the computer to the phone?** On the computer, Settings > Celular, turn the remote on and scan the code with the camera. On the page that opens, tap **Traer mis playlists a este celular**. Both have to be on the same WiFi. Your themes and sounds come along too.
+
+**How do I publish a theme or a sound?** Make the theme in Settings > Apariencia or save the sound in Settings > Sonido, and tap **Publicar**. It opens a proposal on GitHub, which needs an account; we review it and it shows up in the store.
 
 **Where does it keep my things?** On Windows, in `%APPDATA%\Auxer`. On Linux and Mac, in your user's data folder. On Android, inside the app.
 
