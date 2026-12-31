@@ -51,6 +51,8 @@
 - **Un Inicio que te sigue:** filas según lo que escuchaste, y una mezcla diaria de 50 canciones con lo que te gusta
 - **Página de cada artista:** sus canciones, álbumes y videos
 - **Playlists propias, favoritas y cola:** las ordenas arrastrando; con clic derecho agregas, reproduces después o inicias una radio
+- **Compartir una playlist:** la mandas como un enlace; quien lo abre ve las canciones, las escucha en YouTube o las pasa a su Auxer
+- **Seguir artistas:** tocas Seguir en su página y lo nuevo que saquen aparece en Inicio
 - **Sincronizar listas:** guarda una playlist y Auxer descarga solo las canciones que le falten
 - **Descargas que se retoman:** se cancelan, se reintentan y siguen pendientes aunque cierres la app
 - **Sonido:** ecualizador de seis bandas con ajustes listos, volumen parejo, mezcla de hasta 12 segundos entre canciones, y efectos: slowed + reverb, nightcore, concierto o tu propia velocidad
@@ -59,6 +61,8 @@
 - **Mini reproductor:** una ventanita siempre visible en la computadora
 - **Desde el celular:** prendes el control en Ajustes, escaneas el código y manejas la música de la computadora por WiFi; en Android, esa misma página pasa tus playlists de la computadora al celular
 - **En Android:** sigue sonando con la pantalla apagada y se controla desde las notificaciones o con el widget; deslizas para cambiar de canción, compartes con un toque y, si quieres, descargas solo con WiFi
+- **Modo auto:** en el celular, botones gigantes para anterior, pausa y siguiente, con la pantalla siempre encendida
+- **Copia de seguridad:** guardas tus playlists, artistas, temas y sonidos en un archivo y los recuperas en otro equipo
 - **Tu resumen del mes:** minutos, canciones y artistas que más escuchaste
 - **Temporizador para dormir:** 15, 30, 45 o 60 minutos
 - **Sin internet:** lo que descargaste suena igual; si la señal se corta a media canción, sigue donde se quedó cuando vuelve; si mueves o borras un archivo, la canción vuelve a sonar desde internet
@@ -147,6 +151,8 @@ Es la versión menos probada: si algo falla, cuéntanos.
 
 **¿Cómo paso mis playlists de la PC al celular?** En la PC, Ajustes > Celular, prende el control y escanea el código con la cámara. En la página que se abre, toca **Traer mis playlists a este celular**. Los dos tienen que estar en la misma WiFi. También pasan tus temas y tus sonidos.
 
+**¿Cómo le paso una playlist a alguien?** Abre tu playlist y toca el botón del enlace. En el celular eliges a quién mandarla; en la PC se copia y la pegas donde quieras. En la PC, para abrir una que te mandaron, pega el enlace en Buscar. Van hasta 100 canciones y no pasa por ningún servidor: la lista viaja dentro del enlace.
+
 **¿Cómo publico un tema o un sonido?** Crea el tema en Ajustes > Apariencia o guarda el sonido en Ajustes > Sonido, y toca **Publicar**. Se abre una propuesta en GitHub, que necesita cuenta; la revisamos y aparece en la tienda.
 
 **¿Dónde guarda mis cosas?** En Windows, en `%APPDATA%\Auxer`. En Linux y Mac, en la carpeta de datos de tu usuario. En Android, dentro de la app.
@@ -185,6 +191,8 @@ The app is in Spanish for now.
 - **A Home that follows you:** rows based on what you played, and a daily mix of 50 songs you will like
 - **Artist pages:** their songs, albums and videos
 - **Your own playlists, favorites and queue:** sort them by dragging; right-click to add, play next or start a radio
+- **Share a playlist:** send it as a link; whoever opens it sees the songs, plays them on YouTube or adds them to their own Auxer
+- **Follow artists:** tap Seguir on their page and what they release shows up on the home screen
 - **Sync lists:** save a playlist and Auxer downloads only the songs that are missing
 - **Downloads that resume:** cancel them, retry them, and they stay pending even if you close the app
 - **Sound:** six-band equalizer with presets, even volume, up to 12 seconds of crossfade, and effects: slowed + reverb, nightcore, concert or your own speed
@@ -193,6 +201,8 @@ The app is in Spanish for now.
 - **Mini player:** a small always-on-top window on the computer
 - **From your phone:** turn the remote on in Settings, scan the code and control the computer's music over WiFi; on Android, that same page brings your playlists from the computer to the phone
 - **On Android:** it keeps playing with the screen off and is controlled from the notifications or the widget; swipe to change songs, share with a tap and, if you want, download only over WiFi
+- **Car mode:** on the phone, giant buttons for previous, pause and next, with the screen always on
+- **Backup:** save your playlists, artists, themes and sounds to a file and bring them back on another device
 - **Your month in review:** minutes, songs and artists you played the most
 - **Sleep timer:** 15, 30, 45 or 60 minutes
 - **Offline:** what you downloaded plays the same; if the signal drops mid-song, it goes on from there when it returns; if you move or delete a file, the song plays from the internet again
