@@ -40,7 +40,7 @@
 
 ### Lo que trae
 
-- **Buscar y escuchar:** canciones, álbumes, videos, artistas y playlists, sin descargar nada; al terminar la lista sigue con canciones parecidas
+- **Buscar y escuchar:** canciones, álbumes, videos, artistas y playlists, sin descargar nada y casi sin espera; al terminar la lista sigue con canciones parecidas
 - **Descargar:** la canción en M4A original, MP3 (320, 192 o 128) o FLAC, o el video en MP4 hasta la calidad más alta; cada archivo queda con título, artistas, álbum, año, portada y letra
 - **Letra sincronizada:** avanza con la canción y se pone a pantalla completa para cantar; si va a destiempo la corriges, y se queda así para esa canción
 - **Portada, disco o video:** eliges cómo ver la canción; el video va a la par de la música y de la letra
@@ -57,10 +57,10 @@
 - **A tu gusto:** 12 temas claros y oscuros, el color que quieras, tu foto de fondo y cinco tamaños de interfaz; el icono cambia con el tema, y tus temas se comparten como un archivo
 - **Mini reproductor:** una ventanita siempre visible en la computadora
 - **Desde el celular:** prendes el control en Ajustes, escaneas el código y manejas la música de la computadora por WiFi
-- **En Android:** sigue sonando con la pantalla apagada y se controla desde las notificaciones
+- **En Android:** sigue sonando con la pantalla apagada y se controla desde las notificaciones o con el widget; deslizas para cambiar de canción, compartes con un toque y, si quieres, descargas solo con WiFi
 - **Tu resumen del mes:** minutos, canciones y artistas que más escuchaste
 - **Temporizador para dormir:** 15, 30, 45 o 60 minutos
-- **Sin internet:** lo que descargaste suena igual; si mueves o borras un archivo, la canción vuelve a sonar desde internet
+- **Sin internet:** lo que descargaste suena igual; si la señal se corta a media canción, sigue donde se quedó cuando vuelve; si mueves o borras un archivo, la canción vuelve a sonar desde internet
 - **Gratis:** sin anuncios, sin planes y sin crear cuenta
 - **Nativa:** escrita en Rust con egui, sin navegador por dentro
 
@@ -117,6 +117,12 @@ Es la versión menos probada: si algo falla, cuéntanos.
 | Tecla | Qué hace |
 |:--|:--|
 | Espacio | Pausar o seguir |
+| ← / → | Retroceder o adelantar 10 segundos |
+| Ctrl + ← / Ctrl + → | Canción anterior o siguiente |
+| ↑ / ↓ | Subir o bajar el volumen |
+| M | Silenciar |
+| L | Ver la letra |
+| Ctrl + F o F3 | Buscar |
 | Teclas de música | Pausar, anterior y siguiente, aunque Auxer esté minimizada |
 | Alt + ← o botón atrás del ratón | Volver |
 | Esc | Salir de la pantalla completa |
@@ -163,7 +169,7 @@ The app is in Spanish for now.
 
 ### Highlights
 
-- **Search and play:** songs, albums, videos, artists and playlists, without downloading anything; when the list ends it goes on with similar songs
+- **Search and play:** songs, albums, videos, artists and playlists, without downloading anything and with almost no wait; when the list ends it goes on with similar songs
 - **Download:** the song as original M4A, MP3 (320, 192 or 128) or FLAC, or the video as MP4 up to the highest quality; every file gets its title, artists, album, year, cover and lyrics
 - **Synced lyrics:** they follow the song and go full screen to sing along; if they are off you adjust them, and it stays that way for that song
 - **Cover, record or video:** you choose how to see the song; the video keeps in step with the music and the lyrics
@@ -180,10 +186,10 @@ The app is in Spanish for now.
 - **Your look:** 12 light and dark themes, any color, your own background picture and five interface sizes; the icon changes with the theme, and your themes are shared as a file
 - **Mini player:** a small always-on-top window on the computer
 - **From your phone:** turn the remote on in Settings, scan the code and control the computer's music over WiFi
-- **On Android:** it keeps playing with the screen off and is controlled from the notifications
+- **On Android:** it keeps playing with the screen off and is controlled from the notifications or the widget; swipe to change songs, share with a tap and, if you want, download only over WiFi
 - **Your month in review:** minutes, songs and artists you played the most
 - **Sleep timer:** 15, 30, 45 or 60 minutes
-- **Offline:** what you downloaded plays the same; if you move or delete a file, the song plays from the internet again
+- **Offline:** what you downloaded plays the same; if the signal drops mid-song, it goes on from there when it returns; if you move or delete a file, the song plays from the internet again
 - **Free:** no ads, no plans and no account to create
 - **Native:** written in Rust with egui, no browser inside
 
@@ -240,6 +246,12 @@ It is the least tested version: if something fails, tell us.
 | Key | What it does |
 |:--|:--|
 | Space | Pause or resume |
+| ← / → | Go back or forward 10 seconds |
+| Ctrl + ← / Ctrl + → | Previous or next song |
+| ↑ / ↓ | Turn the volume up or down |
+| M | Mute |
+| L | Show the lyrics |
+| Ctrl + F or F3 | Search |
 | Media keys | Pause, previous and next, even with Auxer minimized |
 | Alt + ← or the mouse back button | Back |
 | Esc | Leave full screen |
