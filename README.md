@@ -44,7 +44,8 @@
 - **Descargar:** la canción en M4A original, MP3 (320, 192 o 128) o FLAC, o el video en MP4 hasta la calidad más alta; cada archivo queda con título, artistas, álbum, año, portada y letra
 - **Letra sincronizada:** avanza con la canción y se pone a pantalla completa para cantar; si va a destiempo la corriges, y se queda así para esa canción
 - **Portada, disco o video:** eliges cómo ver la canción; el video va a la par de la música y de la letra
-- **Playlists de Spotify y YouTube:** pegas el enlace, o lo compartes desde el celular, y se abren en Auxer; las de Spotify deben ser públicas y se leen hasta 100 canciones
+- **Tus playlists de Spotify:** inicias sesión dentro de Auxer, en la computadora o en Android, y aparecen solas en tu biblioteca; deben ser públicas y se leen hasta 100 canciones de cada una
+- **Enlaces de Spotify y YouTube:** los pegas, o los compartes desde el celular, y se abren en Auxer
 - **Tu cuenta de YouTube, si quieres:** tus listas, tus me gusta y tus recomendaciones; puedes tener varias cuentas y cambiar entre ellas
 - **Explorar:** lo más escuchado del día en 69 países, y listas por ánimo, momento y género
 - **Un Inicio que te sigue:** filas según lo que escuchaste, y una mezcla diaria de 50 canciones con lo que te gusta
@@ -127,6 +128,8 @@ Es la versión menos probada: si algo falla, cuéntanos.
 
 **¿Cuesta algo?** No. Auxer es gratis: no hay planes, códigos ni compras.
 
+**¿No abre mi playlist de Spotify?** Tiene que ser pública. En Spotify, abre la playlist, toca los tres puntos y elige hacerla pública. «Tus me gusta» no tiene enlace: pásalas a una playlist. En Linux, copia el enlace y pégalo en Descargas.
+
 **¿Dónde queda la música?** En la carpeta `Auxer`, dentro de tu carpeta de Música. Son archivos normales: cópialos al carro, a una memoria o a otro reproductor. En la computadora puedes elegir otra carpeta en Ajustes > Descargas.
 
 **¿Qué calidad elijo?** Original es la más rápida y suena tal como viene. MP3 320 es para autos y parlantes que no leen M4A. FLAC pesa mucho más y no suena mejor que el original: sirve para editar.
@@ -164,7 +167,8 @@ The app is in Spanish for now.
 - **Download:** the song as original M4A, MP3 (320, 192 or 128) or FLAC, or the video as MP4 up to the highest quality; every file gets its title, artists, album, year, cover and lyrics
 - **Synced lyrics:** they follow the song and go full screen to sing along; if they are off you adjust them, and it stays that way for that song
 - **Cover, record or video:** you choose how to see the song; the video keeps in step with the music and the lyrics
-- **Spotify and YouTube playlists:** paste the link, or share it from your phone, and they open in Auxer; Spotify ones must be public and up to 100 songs are read
+- **Your Spotify playlists:** sign in inside Auxer, on the computer or on Android, and they show up in your library; they must be public and up to 100 songs of each are read
+- **Spotify and YouTube links:** paste them, or share them from your phone, and they open in Auxer
 - **Your YouTube account, if you want:** your lists, your likes and your recommendations; you can keep several accounts and switch between them
 - **Explore:** the day's top songs in 69 countries, and lists by mood, moment and genre
 - **A Home that follows you:** rows based on what you played, and a daily mix of 50 songs you will like
@@ -246,6 +250,8 @@ It is the least tested version: if something fails, tell us.
 **Do I need an account?** No. Signing in with Google only brings your YouTube lists, likes and recommendations.
 
 **Does it cost anything?** No. Auxer is free: there are no plans, codes or purchases.
+
+**My Spotify playlist does not open?** It has to be public. In Spotify, open the playlist, tap the three dots and make it public. Liked songs have no link: move them to a playlist. On Linux, copy the link and paste it in Downloads.
 
 **Where does the music go?** To the `Auxer` folder inside your Music folder. They are normal files: copy them to your car, a USB drive or another player. On a computer you can choose another folder in Settings > Downloads.
 
