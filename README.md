@@ -52,6 +52,7 @@
 - **Página de cada artista:** sus canciones, álbumes y videos
 - **Playlists propias, favoritas y cola:** las ordenas arrastrando; con clic derecho agregas, reproduces después o inicias una radio
 - **Compartir una playlist:** la mandas como un enlace; quien lo abre ve las canciones, las escucha en YouTube o las pasa a su Auxer
+- **Modo DJ:** pone canciones parecidas y las une al ritmo, sin silencios ni intros largas; lo diriges por ambiente, década o género, y en Ajustes puedes usar esa mezcla con tus propias listas
 - **Seguir artistas:** tocas Seguir en su página y lo nuevo que saquen aparece en Inicio
 - **Sincronizar listas:** guarda una playlist y Auxer descarga solo las canciones que le falten
 - **Descargas que se retoman:** se cancelan, se reintentan y siguen pendientes aunque cierres la app
@@ -67,7 +68,7 @@
 - **Temporizador para dormir:** 15, 30, 45 o 60 minutos
 - **Sin internet:** lo que descargaste suena igual; si la señal se corta a media canción, sigue donde se quedó cuando vuelve; si mueves o borras un archivo, la canción vuelve a sonar desde internet
 - **Gratis:** sin anuncios, sin planes y sin crear cuenta
-- **Nativa:** escrita en Rust con egui, sin navegador por dentro
+- **Nativa y liviana:** escrita en Rust con egui, sin navegador por dentro; en nuestras pruebas en Windows usa entre 180 y 300 MB de memoria
 
 Las novedades de cada versión están en [Releases](https://github.com/DiegoFernandoLojanTenesaca/auxer-releases/releases).
 
@@ -192,6 +193,7 @@ The app is in Spanish for now.
 - **Artist pages:** their songs, albums and videos
 - **Your own playlists, favorites and queue:** sort them by dragging; right-click to add, play next or start a radio
 - **Share a playlist:** send it as a link; whoever opens it sees the songs, plays them on YouTube or adds them to their own Auxer
+- **DJ mode:** it lines up similar songs and joins them on the beat, without silences or long intros; steer it by mood, decade or genre, and use the same mix with your own lists from Settings
 - **Follow artists:** tap Seguir on their page and what they release shows up on the home screen
 - **Sync lists:** save a playlist and Auxer downloads only the songs that are missing
 - **Downloads that resume:** cancel them, retry them, and they stay pending even if you close the app
@@ -207,7 +209,7 @@ The app is in Spanish for now.
 - **Sleep timer:** 15, 30, 45 or 60 minutes
 - **Offline:** what you downloaded plays the same; if the signal drops mid-song, it goes on from there when it returns; if you move or delete a file, the song plays from the internet again
 - **Free:** no ads, no plans and no account to create
-- **Native:** written in Rust with egui, no browser inside
+- **Native and light:** written in Rust with egui, no browser inside; in our tests on Windows it uses 180 to 300 MB of memory
 
 What is new in each version is in [Releases](https://github.com/DiegoFernandoLojanTenesaca/auxer-releases/releases).
 
