@@ -2,32 +2,70 @@
 
 <h1 align="center">Auxer</h1>
 
-<p align="center">Busca, reproduce y descarga tu música en la PC y en el celular.<br>Gratis, sin anuncios y sin crear cuenta. Para Windows, Android, Linux y Mac.</p>
+<p align="center">Busca, reproduce y descarga tu música en Windows, Android, Linux y Mac, en una sola app liviana y gratis<br><sub>Search, play and download your music on Windows, Android, Linux and Mac, in one light and free app</sub></p>
 
-<p align="center"><a href="https://auxer.pages.dev"><b>auxer.pages.dev</b></a> · <a href="https://github.com/DiegoFernandoLojanTenesaca/auxer-releases/releases/latest">Descargar</a> · <a href="https://github.com/DiegoFernandoLojanTenesaca/auxer-releases/issues">Reportar un fallo</a></p>
+<p align="center"><a href="#español"><b>Español</b></a> · <a href="#english"><b>English</b></a></p>
 
-## Qué hace
+<p align="center"><a href="https://auxer.pages.dev"><b>Página web · Website</b></a> · <a href="https://github.com/DiegoFernandoLojanTenesaca/auxer-releases/releases/latest"><b>Descargar · Download</b></a> · <a href="https://github.com/DiegoFernandoLojanTenesaca/auxer-releases/issues"><b>Reportar un problema · Report a problem</b></a></p>
 
-- **Buscar y escuchar** canciones, álbumes, videos y artistas sin descargarlos. Al terminar la lista sigue con canciones parecidas.
-- **Descargar** en M4A original, MP3 (320, 192 o 128), FLAC o el video en MP4. Cada archivo queda con título, artistas, álbum, año, portada y letra.
-- **Letra sincronizada** que avanza con la canción, también a pantalla completa. Si va a destiempo, la corriges.
-- **Video, portada o disco que gira**: eliges cómo ver la canción, y el video va a la par de la letra.
-- **Playlists de Spotify y YouTube**: compartes o pegas el enlace y se abren en Auxer.
-- **Explorar** lo más escuchado del día en 69 países, listas por momento y género, y una mezcla diaria con lo que te gusta.
-- **Playlists propias, favoritas y cola** que ordenas arrastrando.
-- **Sonido**: ecualizador de seis bandas, volumen parejo, mezcla entre canciones y efectos como slowed y nightcore.
-- **12 temas**, claros y oscuros, y editor para hacer el tuyo.
-- **Sin internet** lo que descargaste suena igual.
+<table align="center">
+  <tr>
+    <td align="center"><b>69</b><br><sub>países con lo más escuchado del día<br>countries with today's top songs</sub></td>
+    <td align="center"><b>12</b><br><sub>temas, y los que tú crees<br>themes, plus the ones you make</sub></td>
+    <td align="center"><b>5</b><br><sub>calidades de audio<br>audio qualities</sub></td>
+    <td align="center"><b>6</b><br><sub>bandas de ecualizador<br>equalizer bands</sub></td>
+    <td align="center"><b>4</b><br><sub>sistemas<br>systems</sub></td>
+    <td align="center"><b>0</b><br><sub>anuncios<br>ads</sub></td>
+  </tr>
+</table>
 
-![Videoclip con la letra sincronizada](docs/video-y-letra.jpg)
+<table>
+  <tr>
+    <td width="50%"><img src="docs/video.jpg" alt="Videoclip con la letra sincronizada · Music video with synced lyrics"></td>
+    <td width="50%"><img src="docs/claro.jpg" alt="Portada y letra con un tema claro · Cover and lyrics on a light theme"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/descargar.jpg" alt="Elegir si bajas la canción o el video · Choosing between the song and the video"></td>
+    <td width="50%"><img src="docs/generos.jpg" alt="Estados de ánimo, momentos y géneros · Moods, moments and genres"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/sonido.jpg" alt="Efectos y ecualizador · Effects and equalizer"></td>
+    <td width="50%"><img src="docs/apariencia.jpg" alt="Temas y colores · Themes and colors"></td>
+  </tr>
+</table>
 
-## En el celular
+<p align="center"><img src="docs/celular.jpg" alt="Auxer en el celular · Auxer on the phone"></p>
 
-Sigue sonando con la pantalla apagada y se controla desde las notificaciones. Desde Spotify o YouTube, toca **Compartir** y elige Auxer.
+## Español
 
-![Auxer en Android](docs/celular.jpg)
+### Lo que trae
 
-## Qué descargar
+- **Buscar y escuchar:** canciones, álbumes, videos, artistas y playlists, sin descargar nada; al terminar la lista sigue con canciones parecidas
+- **Descargar:** la canción en M4A original, MP3 (320, 192 o 128) o FLAC, o el video en MP4 hasta la calidad más alta; cada archivo queda con título, artistas, álbum, año, portada y letra
+- **Letra sincronizada:** avanza con la canción y se pone a pantalla completa para cantar; si va a destiempo la corriges, y se queda así para esa canción
+- **Portada, disco o video:** eliges cómo ver la canción; el video va a la par de la música y de la letra
+- **Playlists de Spotify y YouTube:** pegas el enlace, o lo compartes desde el celular, y se abren en Auxer; las de Spotify deben ser públicas y se leen hasta 100 canciones
+- **Tu cuenta de YouTube, si quieres:** tus listas, tus me gusta y tus recomendaciones; puedes tener varias cuentas y cambiar entre ellas
+- **Explorar:** lo más escuchado del día en 69 países, y listas por ánimo, momento y género
+- **Un Inicio que te sigue:** filas según lo que escuchaste, y una mezcla diaria de 50 canciones con lo que te gusta
+- **Página de cada artista:** sus canciones, álbumes y videos
+- **Playlists propias, favoritas y cola:** las ordenas arrastrando; con clic derecho agregas, reproduces después o inicias una radio
+- **Sincronizar listas:** guarda una playlist y Auxer descarga solo las canciones que le falten
+- **Descargas que se retoman:** se cancelan, se reintentan y siguen pendientes aunque cierres la app
+- **Sonido:** ecualizador de seis bandas con ajustes listos, volumen parejo, mezcla de hasta 12 segundos entre canciones, y efectos: slowed + reverb, nightcore, concierto o tu propia velocidad
+- **A tu gusto:** 12 temas claros y oscuros, el color que quieras, tu foto de fondo y cinco tamaños de interfaz; el icono cambia con el tema, y tus temas se comparten como un archivo
+- **Mini reproductor:** una ventanita siempre visible en la computadora
+- **Desde el celular:** prendes el control en Ajustes, escaneas el código y manejas la música de la computadora por WiFi
+- **En Android:** sigue sonando con la pantalla apagada y se controla desde las notificaciones
+- **Tu resumen del mes:** minutos, canciones y artistas que más escuchaste
+- **Temporizador para dormir:** 15, 30, 45 o 60 minutos
+- **Sin internet:** lo que descargaste suena igual; si mueves o borras un archivo, la canción vuelve a sonar desde internet
+- **Gratis:** sin anuncios, sin planes y sin crear cuenta
+- **Nativa:** escrita en Rust con egui, sin navegador por dentro
+
+Las novedades de cada versión están en [Releases](https://github.com/DiegoFernandoLojanTenesaca/auxer-releases/releases).
+
+### Qué descargar
 
 En [la última versión](https://github.com/DiegoFernandoLojanTenesaca/auxer-releases/releases/latest) hay un archivo por sistema:
 
@@ -35,52 +73,207 @@ En [la última versión](https://github.com/DiegoFernandoLojanTenesaca/auxer-rel
 |:--|:--|
 | `auxer-<versión>-windows-setup.exe` | Windows 10 y 11 de 64 bits |
 | `auxer-<versión>-android.apk` | Teléfonos y tabletas con Android 8 o más nuevo, de 64 bits |
-| `auxer-<versión>-linux-x86_64.AppImage` | Cualquier Linux de 64 bits, sin instalar |
-| `auxer-<versión>-linux-x86_64.deb` | Ubuntu, Debian, Mint y derivados |
-| `auxer-<versión>-linux-x86_64.rpm` | Fedora, openSUSE y otros con paquetes rpm |
+| `auxer-<versión>-linux-x86_64.AppImage` | Cualquier Linux de 64 bits con procesador Intel o AMD, sin instalar |
+| `auxer-<versión>-linux-x86_64.deb` | Ubuntu 22.04, Debian 12, Linux Mint y derivados, o más nuevos |
+| `auxer-<versión>-linux-x86_64.rpm` | Fedora, openSUSE y otros Linux con paquetes rpm |
 | `auxer-<versión>-macos-aarch64.zip` | Mac con Apple Silicon (M1 en adelante) |
 | `auxer-<versión>-macos-x86_64.zip` | Mac con procesador Intel |
 
-### Windows
+### Instalar en Windows
 
-Abre el archivo. Se instala para tu usuario, sin pedir permisos de administrador. El instalador no está firmado, así que Windows avisa la primera vez: **Más información > Ejecutar de todas formas**.
+1. Baja `auxer-<versión>-windows-setup.exe` de la [última versión](https://github.com/DiegoFernandoLojanTenesaca/auxer-releases/releases/latest)
+2. Ábrelo. Se instala para tu usuario en `%LOCALAPPDATA%\Programs\Auxer`, sin pedir permisos de administrador, con su acceso en el menú Inicio
+3. El instalador no está firmado, así que Windows avisa la primera vez: **Más información > Ejecutar de todas formas**
 
-### Android
+### Instalar en Android
 
-Descarga el APK y ábrelo. Si Android pregunta, permite instalar desde tu navegador. Acepta las notificaciones: ahí salen los controles de la música.
+1. Desde el teléfono, baja `auxer-<versión>-android.apk` de la [última versión](https://github.com/DiegoFernandoLojanTenesaca/auxer-releases/releases/latest) y ábrelo
+2. Si Android pregunta, permite instalar aplicaciones desde tu navegador
+3. Acepta las notificaciones: ahí salen los controles de la música
 
-### Linux
+### Instalar en Linux
 
-Dale permiso de ejecución al AppImage y ábrelo, o instala el `.deb` o el `.rpm` de tu distribución.
+- **AppImage:** dale permiso con `chmod +x auxer-*.AppImage` y ábrelo
+- **Ubuntu, Debian y Mint:** `sudo apt install ./auxer-<versión>-linux-x86_64.deb`
+- **Fedora:** `sudo dnf install ./auxer-<versión>-linux-x86_64.rpm`
 
-### Mac
+### Instalar en Mac
 
-Descomprime el archivo y mueve Auxer a Aplicaciones. La primera vez, ábrela desde **Ajustes del Sistema > Privacidad y seguridad > Abrir de todos modos**.
+1. Baja el archivo de tu procesador, descomprímelo y mueve Auxer a Aplicaciones
+2. La primera vez, ábrela desde **Ajustes del Sistema > Privacidad y seguridad > Abrir de todos modos**
 
-## Actualizaciones
+Es la versión menos probada: si algo falla, cuéntanos.
 
-Al abrir, Auxer busca si hay una versión nueva y la instala con un botón, después de comprobar que el archivo llegó completo. Tus listas, ajustes y sesión se conservan.
+### Actualizaciones
 
-## Temas
+- Al abrir, la app busca en este repositorio si hay una versión nueva y te muestra sus novedades
+- La instalas con un botón: Auxer la baja, comprueba su SHA-256 y la instala encima. En Android y en los paquetes .deb y .rpm, el sistema te pide confirmar
+- Ajustes > Acerca de lo revisa cuando quieras
+- Tus listas, ajustes, descargas y sesión se conservan
 
-![Seis de los doce temas](docs/temas.jpg)
+### Atajos
 
-Un tema es un archivo pequeño: lo creas en Ajustes, Apariencia, y se lo pasas a quien quieras.
+| Tecla | Qué hace |
+|:--|:--|
+| Espacio | Pausar o seguir |
+| Teclas de música | Pausar, anterior y siguiente, aunque Auxer esté minimizada |
+| Alt + ← o botón atrás del ratón | Volver |
+| Esc | Salir de la pantalla completa |
+| Clic derecho en una canción | Agregar a una playlist, reproducir después, iniciar radio o copiar el enlace |
 
-## Preguntas
+### Preguntas
 
-**¿Necesito una cuenta?** No. Si entras con Google ves además tus listas, tus me gusta y tus recomendaciones de YouTube Music.
+**¿Necesito una cuenta?** No. Entrar con Google solo sirve para ver tus listas, tus me gusta y tus recomendaciones de YouTube.
 
-**¿Dónde queda la música?** En la carpeta Auxer, dentro de tu carpeta de Música. Son archivos normales.
+**¿Cuesta algo?** No. Auxer es gratis: no hay planes, códigos ni compras.
 
-**¿Qué datos salen de mi equipo?** Ninguno hacia nosotros: Auxer no tiene servidores. Tus listas, tu historial y tu sesión se guardan en tu equipo.
+**¿Dónde queda la música?** En la carpeta `Auxer`, dentro de tu carpeta de Música. Son archivos normales: cópialos al carro, a una memoria o a otro reproductor. En la computadora puedes elegir otra carpeta en Ajustes > Descargas.
 
-**¿Hay para iPhone?** Todavía no.
+**¿Qué calidad elijo?** Original es la más rápida y suena tal como viene. MP3 320 es para autos y parlantes que no leen M4A. FLAC pesa mucho más y no suena mejor que el original: sirve para editar.
 
-## Reportar un problema
+**¿La letra va adelantada o atrasada?** Tócala con **–** y **+** en la pantalla de la canción. Auxer lo recuerda para esa canción.
 
-Abre un [issue](https://github.com/DiegoFernandoLojanTenesaca/auxer-releases/issues) con tu sistema, la versión (Ajustes > Acerca de) y qué pasó. El botón **Copiar informe** de esa pantalla junta los datos.
+**¿Una búsqueda no da resultados?** YouTube a veces limita las búsquedas por un rato. Auxer te avisa; prueba más tarde.
+
+**¿Dónde guarda mis cosas?** En Windows, en `%APPDATA%\Auxer`. En Linux y Mac, en la carpeta de datos de tu usuario. En Android, dentro de la app.
+
+**¿Cómo la desinstalo?** En Windows, Configuración > Aplicaciones > Aplicaciones instaladas > Auxer > Desinstalar. Tu música y tus ajustes quedan por si vuelves.
+
+**¿Hay para iPhone?** Todavía no. Desde un iPhone sí puedes controlar la música de la computadora por WiFi.
+
+### Requisitos
+
+- Uno de los sistemas de [Qué descargar](#qué-descargar)
+- Conexión a internet para buscar, escuchar y descargar; lo descargado suena sin ella
+
+### Privacidad
+
+Sin telemetría y sin servidores nuestros: tus listas, tu historial y tu sesión se guardan en tu equipo. Auxer se conecta a YouTube para buscar y reproducir, a Spotify cuando abres una de sus listas, a LRCLIB para las letras y a GitHub para saber si hay una versión nueva. El control desde el celular solo funciona en tu red, y está apagado hasta que lo prendes.
+
+### Reportar un problema
+
+Abre un [issue](https://github.com/DiegoFernandoLojanTenesaca/auxer-releases/issues) con tu sistema, la versión (Ajustes > Acerca de) y qué pasó. El botón **Copiar informe** de esa pantalla junta los datos. Mira antes si ya hay uno igual.
+
+## English
+
+The app is in Spanish for now.
+
+### Highlights
+
+- **Search and play:** songs, albums, videos, artists and playlists, without downloading anything; when the list ends it goes on with similar songs
+- **Download:** the song as original M4A, MP3 (320, 192 or 128) or FLAC, or the video as MP4 up to the highest quality; every file gets its title, artists, album, year, cover and lyrics
+- **Synced lyrics:** they follow the song and go full screen to sing along; if they are off you adjust them, and it stays that way for that song
+- **Cover, record or video:** you choose how to see the song; the video keeps in step with the music and the lyrics
+- **Spotify and YouTube playlists:** paste the link, or share it from your phone, and they open in Auxer; Spotify ones must be public and up to 100 songs are read
+- **Your YouTube account, if you want:** your lists, your likes and your recommendations; you can keep several accounts and switch between them
+- **Explore:** the day's top songs in 69 countries, and lists by mood, moment and genre
+- **A Home that follows you:** rows based on what you played, and a daily mix of 50 songs you will like
+- **Artist pages:** their songs, albums and videos
+- **Your own playlists, favorites and queue:** sort them by dragging; right-click to add, play next or start a radio
+- **Sync lists:** save a playlist and Auxer downloads only the songs that are missing
+- **Downloads that resume:** cancel them, retry them, and they stay pending even if you close the app
+- **Sound:** six-band equalizer with presets, even volume, up to 12 seconds of crossfade, and effects: slowed + reverb, nightcore, concert or your own speed
+- **Your look:** 12 light and dark themes, any color, your own background picture and five interface sizes; the icon changes with the theme, and your themes are shared as a file
+- **Mini player:** a small always-on-top window on the computer
+- **From your phone:** turn the remote on in Settings, scan the code and control the computer's music over WiFi
+- **On Android:** it keeps playing with the screen off and is controlled from the notifications
+- **Your month in review:** minutes, songs and artists you played the most
+- **Sleep timer:** 15, 30, 45 or 60 minutes
+- **Offline:** what you downloaded plays the same; if you move or delete a file, the song plays from the internet again
+- **Free:** no ads, no plans and no account to create
+- **Native:** written in Rust with egui, no browser inside
+
+What is new in each version is in [Releases](https://github.com/DiegoFernandoLojanTenesaca/auxer-releases/releases).
+
+### What to download
+
+[The latest release](https://github.com/DiegoFernandoLojanTenesaca/auxer-releases/releases/latest) has one file per system:
+
+| File | For |
+|:--|:--|
+| `auxer-<version>-windows-setup.exe` | 64-bit Windows 10 and 11 |
+| `auxer-<version>-android.apk` | 64-bit phones and tablets with Android 8 or newer |
+| `auxer-<version>-linux-x86_64.AppImage` | Any 64-bit Linux on Intel or AMD, nothing to install |
+| `auxer-<version>-linux-x86_64.deb` | Ubuntu 22.04, Debian 12, Linux Mint and derivatives, or newer |
+| `auxer-<version>-linux-x86_64.rpm` | Fedora, openSUSE and other Linux with rpm packages |
+| `auxer-<version>-macos-aarch64.zip` | Macs with Apple Silicon (M1 and later) |
+| `auxer-<version>-macos-x86_64.zip` | Macs with an Intel processor |
+
+### Install on Windows
+
+1. Download `auxer-<version>-windows-setup.exe` from the [latest release](https://github.com/DiegoFernandoLojanTenesaca/auxer-releases/releases/latest)
+2. Open it. It installs for your user in `%LOCALAPPDATA%\Programs\Auxer`, without admin rights, with a Start menu shortcut
+3. The installer is not signed, so Windows warns the first time: **More info > Run anyway**
+
+### Install on Android
+
+1. On the phone, download `auxer-<version>-android.apk` from the [latest release](https://github.com/DiegoFernandoLojanTenesaca/auxer-releases/releases/latest) and open it
+2. If Android asks, allow installing apps from your browser
+3. Accept the notifications: that is where the music controls are
+
+### Install on Linux
+
+- **AppImage:** make it executable with `chmod +x auxer-*.AppImage` and open it
+- **Ubuntu, Debian and Mint:** `sudo apt install ./auxer-<version>-linux-x86_64.deb`
+- **Fedora:** `sudo dnf install ./auxer-<version>-linux-x86_64.rpm`
+
+### Install on Mac
+
+1. Download the file for your processor, unzip it and move Auxer to Applications
+2. The first time, open it from **System Settings > Privacy & Security > Open Anyway**
+
+It is the least tested version: if something fails, tell us.
+
+### Updates
+
+- When it opens, the app checks this repository for a new version and shows you what is new
+- You install it with one button: Auxer downloads it, checks its SHA-256 and installs it on top. On Android and with the .deb and .rpm packages, the system asks you to confirm
+- Settings > About (Ajustes > Acerca de) checks whenever you want
+- Your lists, settings, downloads and session are kept
+
+### Shortcuts
+
+| Key | What it does |
+|:--|:--|
+| Space | Pause or resume |
+| Media keys | Pause, previous and next, even with Auxer minimized |
+| Alt + ← or the mouse back button | Back |
+| Esc | Leave full screen |
+| Right-click on a song | Add to a playlist, play next, start a radio or copy the link |
+
+### Questions
+
+**Do I need an account?** No. Signing in with Google only brings your YouTube lists, likes and recommendations.
+
+**Does it cost anything?** No. Auxer is free: there are no plans, codes or purchases.
+
+**Where does the music go?** To the `Auxer` folder inside your Music folder. They are normal files: copy them to your car, a USB drive or another player. On a computer you can choose another folder in Settings > Downloads.
+
+**Which quality should I choose?** Original is the fastest and sounds just as it comes. MP3 320 is for cars and speakers that cannot read M4A. FLAC is much bigger and does not sound better than the original: it is for editing.
+
+**Are the lyrics early or late?** Use **–** and **+** on the song screen. Auxer remembers it for that song.
+
+**A search gives no results?** YouTube sometimes limits searches for a while. Auxer tells you; try again later.
+
+**Where does it keep my things?** On Windows, in `%APPDATA%\Auxer`. On Linux and Mac, in your user's data folder. On Android, inside the app.
+
+**How do I uninstall it?** On Windows, Settings > Apps > Installed apps > Auxer > Uninstall. Your music and settings stay in case you come back.
+
+**Is there an iPhone version?** Not yet. You can still control the computer's music from an iPhone over WiFi.
+
+### Requirements
+
+- One of the systems in [What to download](#what-to-download)
+- An internet connection to search, play and download; what you downloaded plays without it
+
+### Privacy
+
+No telemetry and no servers of ours: your lists, your history and your session are kept on your device. Auxer connects to YouTube to search and play, to Spotify when you open one of its lists, to LRCLIB for the lyrics and to GitHub to know whether there is a new version. The phone remote only works on your network, and it is off until you turn it on.
+
+### Report a problem
+
+Open an [issue](https://github.com/DiegoFernandoLojanTenesaca/auxer-releases/issues) with your system, the version (Settings > About) and what happened. The **Copiar informe** button on that screen gathers the details. Check first whether one already exists.
 
 ---
 
-Hecha por Xynitra. También hacemos [Ruxer TV](https://github.com/DiegoFernandoLojanTenesaca/ruxer-tv-releases).
+<p align="center">Hecha por Xynitra · Made by Xynitra<br><a href="https://github.com/DiegoFernandoLojanTenesaca/ruxer-tv-releases">Ruxer TV</a></p>
