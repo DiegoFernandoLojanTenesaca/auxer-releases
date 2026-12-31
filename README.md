@@ -32,9 +32,15 @@
     <td width="50%"><img src="docs/sonido.jpg" alt="Efectos y ecualizador · Effects and equalizer"></td>
     <td width="50%"><img src="docs/apariencia.jpg" alt="Temas y colores · Themes and colors"></td>
   </tr>
+  <tr>
+    <td width="50%"><img src="docs/dj.jpg" alt="Modo DJ con canciones parecidas · DJ mode with similar songs"></td>
+    <td width="50%"><img src="docs/artistas.jpg" alt="Lo nuevo de los artistas que sigues · New releases from the artists you follow"></td>
+  </tr>
 </table>
 
 <p align="center"><img src="docs/celular.jpg" alt="Auxer en el celular · Auxer on the phone"></p>
+
+<p align="center"><img src="docs/celular-nuevo.jpg" alt="Modo DJ, modo auto, artistas que sigues y playlists por enlace · DJ mode, car mode, followed artists and shared playlists"></p>
 
 ## Español
 
@@ -132,7 +138,7 @@ Es la versión menos probada: si algo falla, cuéntanos.
 | Teclas de música | Pausar, anterior y siguiente, aunque Auxer esté minimizada |
 | Alt + ← o botón atrás del ratón | Volver |
 | Esc | Salir de la pantalla completa |
-| Clic derecho en una canción | Agregar a una playlist, reproducir después, iniciar radio o copiar el enlace |
+| Clic derecho en una canción | Agregar a una playlist, reproducir después, iniciar radio, poner el DJ desde ahí o copiar el enlace |
 
 ### Preguntas
 
@@ -151,6 +157,10 @@ Es la versión menos probada: si algo falla, cuéntanos.
 **¿Una búsqueda no da resultados?** YouTube a veces limita las búsquedas por un rato. Auxer te avisa; prueba más tarde.
 
 **¿Cómo paso mis playlists de la PC al celular?** En la PC, Ajustes > Celular, prende el control y escanea el código con la cámara. En la página que se abre, toca **Traer mis playlists a este celular**. Los dos tienen que estar en la misma WiFi. También pasan tus temas y tus sonidos.
+
+**¿Qué hace el modo DJ?** Desde la canción que suena busca otras parecidas y las une, sin silencios ni intros largas. Si el ritmo de las dos es cercano, entran golpe con golpe; si no, hace una mezcla suave. Lo enciendes en Inicio, en la cola o en el menú de una canción, y lo diriges con los botones de ambiente, década y género.
+
+**¿Cómo guardo una copia de mis cosas?** Ajustes > Cuentas > Copia de seguridad > **Guardar**. Lleva tus playlists, artistas, temas y sonidos, no las canciones ni tus sesiones. En el otro equipo, en el mismo sitio, toca **Recuperar**.
 
 **¿Cómo le paso una playlist a alguien?** Abre tu playlist y toca el botón del enlace. En el celular eliges a quién mandarla; en la PC se copia y la pegas donde quieras. En la PC, para abrir una que te mandaron, pega el enlace en Buscar. Van hasta 100 canciones y no pasa por ningún servidor: la lista viaja dentro del enlace.
 
@@ -273,7 +283,7 @@ It is the least tested version: if something fails, tell us.
 | Media keys | Pause, previous and next, even with Auxer minimized |
 | Alt + ← or the mouse back button | Back |
 | Esc | Leave full screen |
-| Right-click on a song | Add to a playlist, play next, start a radio or copy the link |
+| Right-click on a song | Add to a playlist, play next, start a radio, start the DJ from there or copy the link |
 
 ### Questions
 
@@ -292,6 +302,12 @@ It is the least tested version: if something fails, tell us.
 **A search gives no results?** YouTube sometimes limits searches for a while. Auxer tells you; try again later.
 
 **How do I move my playlists from the computer to the phone?** On the computer, Settings > Celular, turn the remote on and scan the code with the camera. On the page that opens, tap **Traer mis playlists a este celular**. Both have to be on the same WiFi. Your themes and sounds come along too.
+
+**What does DJ mode do?** From the song that is playing it finds similar ones and joins them, without silences or long intros. If both tempos are close, they meet beat over beat; if not, it makes a soft blend. Turn it on from Inicio, the queue or a song's menu, and steer it with the mood, decade and genre buttons.
+
+**How do I send a playlist to someone?** Open your playlist and tap the link button. On the phone you choose who gets it; on the computer it is copied, so paste it anywhere. To open one you received on a computer, paste the link in Buscar. It holds up to 100 songs and goes through no server: the list travels inside the link.
+
+**How do I keep a copy of my things?** Settings > Cuentas > Copia de seguridad > **Guardar**. It holds your playlists, artists, themes and sounds, not the songs or your sessions. On the other device, in the same place, tap **Recuperar**.
 
 **How do I publish a theme or a sound?** Make the theme in Settings > Apariencia or save the sound in Settings > Sonido, and tap **Publicar**. It opens a proposal on GitHub, which needs an account; we review it and it shows up in the store.
 
