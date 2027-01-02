@@ -50,7 +50,7 @@
 
 - **Buscar y escuchar:** canciones, álbumes, videos, artistas y playlists, sin descargar nada y casi sin espera; al terminar la lista sigue con canciones parecidas
 - **Descargar:** la canción en M4A original, MP3 (320, 192 o 128) o FLAC, o el video en MP4 hasta la calidad más alta; cada archivo queda con título, artistas, álbum, año, portada y letra
-- **Letra sincronizada:** avanza con la canción y se pone a pantalla completa para cantar; si va a destiempo la corriges, y se queda así para esa canción
+- **Letra sincronizada:** avanza con la canción, y con «Cantar» se pone a pantalla completa; si va a destiempo la corriges, y se queda así para esa canción
 - **Portada, disco o video:** eliges cómo ver la canción; el video va a la par de la música y de la letra
 - **Tus playlists de Spotify:** inicias sesión dentro de Auxer, en la computadora o en Android, y aparecen solas en tu biblioteca; deben ser públicas y se leen hasta 100 canciones de cada una
 - **SoundCloud:** buscas remixes, mezclas de DJ y artistas nuevos que no están en YouTube, ves las tendencias de la semana, y los guardas y descargas igual
@@ -63,7 +63,7 @@
 - **Compartir una playlist:** la mandas como un enlace; quien lo toca la abre directo en su Auxer, o ve las canciones y las escucha en YouTube
 - **Modo DJ:** elige canciones del mismo ritmo y tonalidad y las une sin silencios ni intros largas; lo diriges por ambiente, década, género o solo remixes, y en Ajustes puedes usar esa mezcla con tus propias listas
 - **Mesa del DJ:** «Mezclar ya», eco, bucle, redoble y un filtro de graves a agudos; muestra el ritmo, la tonalidad y cuándo entra la siguiente
-- **Modo fiesta:** tus invitados escanean un código y ponen canciones desde su celular, sin instalar nada, también con iPhone; suenan por turnos, una de cada quien, y solo tú controlas la música; «Mostrar en grande» la pone en la tele
+- **Modo fiesta:** tus invitados escanean un código y ponen canciones desde su celular, sin instalar nada, también con iPhone; suenan por turnos, las más votadas suben, y solo tú controlas la música; «Mostrar en grande» la pone en la tele
 - **Seguir artistas:** tocas Seguir en su página y lo nuevo que saquen aparece en Inicio
 - **Sincronizar listas:** guarda una playlist y Auxer descarga solo las canciones que le falten
 - **Descargas que se retoman:** se cancelan, se reintentan y siguen pendientes aunque cierres la app
@@ -73,14 +73,15 @@
 - **Mini reproductor:** una ventanita siempre visible en la computadora
 - **Desde el celular:** prendes el control en Ajustes, escaneas el código y manejas la música de la computadora por WiFi; en Android, esa misma página pasa tus playlists de la computadora al celular
 - **En Android:** sigue sonando con la pantalla apagada y se controla desde las notificaciones o con el widget; deslizas para cambiar de canción, compartes con un toque y, si quieres, descargas solo con WiFi
-- **Modo auto:** en el celular, botones gigantes para anterior, pausa y siguiente, con la pantalla siempre encendida
+- **Modo auto:** botones gigantes, la hora, me gusta, DJ y tus listas en grande, con la pantalla siempre encendida; deslizas para cambiar de canción
+- **Pídela por voz, en Android:** toca el micrófono y di «Pon De Música Ligera», «siguiente» o «pausa»; también sirve para buscar
 - **Copia de seguridad:** guardas tus playlists, artistas, temas y sonidos en un archivo y los recuperas en otro equipo
 - **Tu resumen del mes:** minutos, canciones y artistas que más escuchaste
 - **Temporizador para dormir:** 15, 30, 45 o 60 minutos
 - **Si una canción no abre:** Auxer busca otra versión y sigue sonando
 - **Sin internet:** lo que descargaste suena igual; si la señal se corta a media canción, sigue donde se quedó cuando vuelve; si mueves o borras un archivo, la canción vuelve a sonar desde internet
 - **Gratis:** sin anuncios, sin planes y sin crear cuenta
-- **Nativa y liviana:** escrita en Rust con egui, sin navegador por dentro; en nuestras pruebas en Windows usa entre 180 y 300 MB de memoria
+- **Nativa y liviana:** escrita en Rust con egui, sin navegador por dentro; en nuestras pruebas en Windows usa entre 180 y 250 MB de memoria, y casi nada minimizada
 
 Las novedades de cada versión están en [Releases](https://github.com/DiegoFernandoLojanTenesaca/auxer-releases/releases).
 
@@ -166,7 +167,9 @@ Es la versión menos probada: si algo falla, cuéntanos.
 
 **¿Qué hace el modo DJ?** Desde la canción que suena busca otras parecidas y las une, sin silencios ni intros largas. Si el ritmo de las dos es cercano, entran golpe con golpe; si no, la primera se va con un eco y la otra entra en su golpe. Lo enciendes en Inicio, en la cola o en el menú de una canción, y lo diriges con los botones de ambiente, década, género y remixes. **Mezclar ya** pasa a la siguiente en el próximo compás; **Bucle** y **Redoble** repiten un pedazo hasta que los apagues. Qué tan larga es la mezcla lo eliges en Ajustes > Sonido.
 
-**¿Cómo hago una fiesta?** En Inicio toca **Modo fiesta** y después **Empezar la fiesta**. Tus invitados se conectan a la misma WiFi, o a la zona WiFi de tu celular, abren la cámara, apuntan al código y tocan el enlace. Ahí buscan y agregan hasta 10 canciones cada uno, que suenan antes que tu cola y por turnos. No pueden pausar, saltar ni mover el volumen, y tú quitas la que quieras. Si la computadora pregunta por la red, pulsa Permitir. En Android, para apagar la pantalla deja la música sonando.
+**¿Cómo hago una fiesta?** En Inicio toca **Modo fiesta** y después **Empezar la fiesta**. Tus invitados se conectan a la misma WiFi, o a la zona WiFi de tu celular, abren la cámara, apuntan al código y tocan el enlace. Ahí buscan y agregan hasta 10 canciones cada uno, que suenan antes que tu cola y por turnos. También votan por las canciones de los demás: la que tenga más votos pasa primero. No pueden pausar, saltar ni mover el volumen, y tú quitas la que quieras. Si la computadora pregunta por la red, pulsa Permitir. En Android, para apagar la pantalla deja la música sonando.
+
+**¿Cómo pido una canción por voz?** En Android, toca el micrófono en Buscar, o **Pídela** en el modo auto. Entiende el nombre de una canción o un artista, y también «siguiente», «anterior», «pausa» y «sigue». Mientras hablas, la música se detiene.
 
 **¿Cómo guardo una copia de mis cosas?** Ajustes > Cuentas > Copia de seguridad > **Guardar**. Lleva tus playlists, artistas, temas y sonidos, no las canciones ni tus sesiones. En el otro equipo, en el mismo sitio, toca **Recuperar**.
 
@@ -187,7 +190,7 @@ Es la versión menos probada: si algo falla, cuéntanos.
 
 ### Privacidad
 
-Sin telemetría y sin servidores nuestros: tus listas, tu historial y tu sesión se guardan en tu equipo. Auxer se conecta a YouTube para buscar y reproducir, a SoundCloud para sus búsquedas y tendencias, a Spotify cuando abres una de sus listas, a LRCLIB para las letras y a GitHub para saber si hay una versión nueva. El control desde el celular solo funciona en tu red, y está apagado hasta que lo prendes.
+Sin telemetría y sin servidores nuestros: tus listas, tu historial y tu sesión se guardan en tu equipo. Auxer se conecta a YouTube para buscar y reproducir, a SoundCloud para sus búsquedas y tendencias, a Spotify cuando abres una de sus listas, a LRCLIB para las letras y a GitHub para saber si hay una versión nueva. Cuando pides algo por voz, te escucha el servicio de voz de tu celular y a Auxer solo le llega el texto. El control desde el celular solo funciona en tu red, y está apagado hasta que lo prendes.
 
 ### Reportar un problema
 
@@ -201,7 +204,7 @@ The app is in Spanish for now.
 
 - **Search and play:** songs, albums, videos, artists and playlists, without downloading anything and with almost no wait; when the list ends it goes on with similar songs
 - **Download:** the song as original M4A, MP3 (320, 192 or 128) or FLAC, or the video as MP4 up to the highest quality; every file gets its title, artists, album, year, cover and lyrics
-- **Synced lyrics:** they follow the song and go full screen to sing along; if they are off you adjust them, and it stays that way for that song
+- **Synced lyrics:** they follow the song, and «Cantar» puts them full screen to sing along; if they are off you adjust them, and it stays that way for that song
 - **Cover, record or video:** you choose how to see the song; the video keeps in step with the music and the lyrics
 - **Your Spotify playlists:** sign in inside Auxer, on the computer or on Android, and they show up in your library; they must be public and up to 100 songs of each are read
 - **SoundCloud:** search for remixes, DJ mixes and new artists that are not on YouTube, see this week's trends, and save and download them the same way
@@ -214,7 +217,7 @@ The app is in Spanish for now.
 - **Share a playlist:** send it as a link; whoever taps it opens it right in their Auxer, or sees the songs and plays them on YouTube
 - **DJ mode:** it picks songs with the same beat and key and joins them without silences or long intros; steer it by mood, decade, genre or remixes only, and use the same mix with your own lists from Settings
 - **DJ desk:** mix now, echo, loop, roll and a filter from lows to highs; it shows the tempo, the key and when the next song comes in
-- **Party mode:** your guests scan a code and add songs from their own phones, nothing to install, iPhones too; songs take turns, one from each guest, and only you control the music; «Mostrar en grande» puts it on the TV
+- **Party mode:** your guests scan a code and add songs from their own phones, nothing to install, iPhones too; songs take turns, the most voted ones move up, and only you control the music; «Mostrar en grande» puts it on the TV
 - **Follow artists:** tap Seguir on their page and what they release shows up on the home screen
 - **Sync lists:** save a playlist and Auxer downloads only the songs that are missing
 - **Downloads that resume:** cancel them, retry them, and they stay pending even if you close the app
@@ -224,14 +227,15 @@ The app is in Spanish for now.
 - **Mini player:** a small always-on-top window on the computer
 - **From your phone:** turn the remote on in Settings, scan the code and control the computer's music over WiFi; on Android, that same page brings your playlists from the computer to the phone
 - **On Android:** it keeps playing with the screen off and is controlled from the notifications or the widget; swipe to change songs, share with a tap and, if you want, download only over WiFi
-- **Car mode:** on the phone, giant buttons for previous, pause and next, with the screen always on
+- **Car mode:** giant buttons, the time, likes, DJ and your lists in large tiles, with the screen always on; swipe to change songs
+- **Ask by voice, on Android:** tap the microphone and say «Pon De Música Ligera», «siguiente» or «pausa»; it works for searching too
 - **Backup:** save your playlists, artists, themes and sounds to a file and bring them back on another device
 - **Your month in review:** minutes, songs and artists you played the most
 - **Sleep timer:** 15, 30, 45 or 60 minutes
 - **If a song will not open:** Auxer finds another version and keeps playing
 - **Offline:** what you downloaded plays the same; if the signal drops mid-song, it goes on from there when it returns; if you move or delete a file, the song plays from the internet again
 - **Free:** no ads, no plans and no account to create
-- **Native and light:** written in Rust with egui, no browser inside; in our tests on Windows it uses 180 to 300 MB of memory
+- **Native and light:** written in Rust with egui, no browser inside; in our tests on Windows it uses 180 to 250 MB of memory, and next to nothing when minimized
 
 What is new in each version is in [Releases](https://github.com/DiegoFernandoLojanTenesaca/auxer-releases/releases).
 
@@ -319,7 +323,9 @@ It is the least tested version: if something fails, tell us.
 
 **How do I send a playlist to someone?** Open your playlist and tap the link button. On the phone you choose who gets it; on the computer it is copied, so paste it anywhere. Whoever gets it taps the link and it opens in their Auxer on Android, Windows and Linux; on a Mac, paste the link in Buscar. It holds up to 100 songs and goes through no server: the list travels inside the link.
 
-**How do I throw a party?** On Inicio tap **Modo fiesta** and then **Empezar la fiesta**. Your guests join the same WiFi, or your phone's hotspot, open the camera, point at the code and tap the link. There they search and add up to 10 songs each, which play before your queue and take turns. They cannot pause, skip or change the volume, and you remove whatever you want. If the computer asks about the network, allow it. On Android, leave the music playing if you want to turn the screen off.
+**How do I throw a party?** On Inicio tap **Modo fiesta** and then **Empezar la fiesta**. Your guests join the same WiFi, or your phone's hotspot, open the camera, point at the code and tap the link. There they search and add up to 10 songs each, which play before your queue and take turns. They also vote for each other's songs: the one with the most votes goes first. They cannot pause, skip or change the volume, and you remove whatever you want. If the computer asks about the network, allow it. On Android, leave the music playing if you want to turn the screen off.
+
+**How do I ask for a song by voice?** On Android, tap the microphone in Buscar, or **Pídela** in car mode. It understands the name of a song or an artist, and also «siguiente» (next), «anterior» (previous), «pausa» and «sigue» (resume). The music stops while you talk.
 
 **How do I keep a copy of my things?** Settings > Cuentas > Copia de seguridad > **Guardar**. It holds your playlists, artists, themes and sounds, not the songs or your sessions. On the other device, in the same place, tap **Recuperar**.
 
@@ -338,7 +344,7 @@ It is the least tested version: if something fails, tell us.
 
 ### Privacy
 
-No telemetry and no servers of ours: your lists, your history and your session are kept on your device. Auxer connects to YouTube to search and play, to SoundCloud for its searches and trends, to Spotify when you open one of its lists, to LRCLIB for the lyrics and to GitHub to know whether there is a new version. The phone remote only works on your network, and it is off until you turn it on.
+No telemetry and no servers of ours: your lists, your history and your session are kept on your device. Auxer connects to YouTube to search and play, to SoundCloud for its searches and trends, to Spotify when you open one of its lists, to LRCLIB for the lyrics and to GitHub to know whether there is a new version. When you ask by voice, your phone's speech service listens and Auxer only gets the text. The phone remote only works on your network, and it is off until you turn it on.
 
 ### Report a problem
 
