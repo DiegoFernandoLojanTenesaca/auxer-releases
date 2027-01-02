@@ -38,6 +38,8 @@
   </tr>
 </table>
 
+<p align="center"><img src="docs/fiesta.jpg" width="100%" alt="Modo fiesta en la tele: la canción, el código y lo que viene · Party mode on the TV: the song, the code and what comes next"></p>
+
 <p align="center"><img src="docs/celular.jpg" alt="Auxer en el celular · Auxer on the phone"></p>
 
 <p align="center"><img src="docs/celular-nuevo.jpg" alt="Mesa del DJ, SoundCloud, armar una playlist y modo auto · DJ desk, SoundCloud, making a playlist and car mode"></p>
@@ -61,6 +63,7 @@
 - **Compartir una playlist:** la mandas como un enlace; quien lo toca la abre directo en su Auxer, o ve las canciones y las escucha en YouTube
 - **Modo DJ:** elige canciones del mismo ritmo y tonalidad y las une sin silencios ni intros largas; lo diriges por ambiente, década, género o solo remixes, y en Ajustes puedes usar esa mezcla con tus propias listas
 - **Mesa del DJ:** «Mezclar ya», eco, bucle, redoble y un filtro de graves a agudos; muestra el ritmo, la tonalidad y cuándo entra la siguiente
+- **Modo fiesta:** tus invitados escanean un código y ponen canciones desde su celular, sin instalar nada, también con iPhone; suenan por turnos, una de cada quien, y solo tú controlas la música; «Mostrar en grande» la pone en la tele
 - **Seguir artistas:** tocas Seguir en su página y lo nuevo que saquen aparece en Inicio
 - **Sincronizar listas:** guarda una playlist y Auxer descarga solo las canciones que le falten
 - **Descargas que se retoman:** se cancelan, se reintentan y siguen pendientes aunque cierres la app
@@ -163,6 +166,8 @@ Es la versión menos probada: si algo falla, cuéntanos.
 
 **¿Qué hace el modo DJ?** Desde la canción que suena busca otras parecidas y las une, sin silencios ni intros largas. Si el ritmo de las dos es cercano, entran golpe con golpe; si no, la primera se va con un eco y la otra entra en su golpe. Lo enciendes en Inicio, en la cola o en el menú de una canción, y lo diriges con los botones de ambiente, década, género y remixes. **Mezclar ya** pasa a la siguiente en el próximo compás; **Bucle** y **Redoble** repiten un pedazo hasta que los apagues. Qué tan larga es la mezcla lo eliges en Ajustes > Sonido.
 
+**¿Cómo hago una fiesta?** En Inicio toca **Modo fiesta** y después **Empezar la fiesta**. Tus invitados se conectan a la misma WiFi, o a la zona WiFi de tu celular, abren la cámara, apuntan al código y tocan el enlace. Ahí buscan y agregan hasta 10 canciones cada uno, que suenan antes que tu cola y por turnos. No pueden pausar, saltar ni mover el volumen, y tú quitas la que quieras. Si la computadora pregunta por la red, pulsa Permitir. En Android, para apagar la pantalla deja la música sonando.
+
 **¿Cómo guardo una copia de mis cosas?** Ajustes > Cuentas > Copia de seguridad > **Guardar**. Lleva tus playlists, artistas, temas y sonidos, no las canciones ni tus sesiones. En el otro equipo, en el mismo sitio, toca **Recuperar**.
 
 **¿Cómo le paso una playlist a alguien?** Abre tu playlist y toca el botón del enlace. En el celular eliges a quién mandarla; en la PC se copia y la pegas donde quieras. Quien la recibe toca el enlace y se abre en su Auxer, en Android, Windows y Linux; en la Mac, pega el enlace en Buscar. Van hasta 100 canciones y no pasa por ningún servidor: la lista viaja dentro del enlace.
@@ -209,6 +214,7 @@ The app is in Spanish for now.
 - **Share a playlist:** send it as a link; whoever taps it opens it right in their Auxer, or sees the songs and plays them on YouTube
 - **DJ mode:** it picks songs with the same beat and key and joins them without silences or long intros; steer it by mood, decade, genre or remixes only, and use the same mix with your own lists from Settings
 - **DJ desk:** mix now, echo, loop, roll and a filter from lows to highs; it shows the tempo, the key and when the next song comes in
+- **Party mode:** your guests scan a code and add songs from their own phones, nothing to install, iPhones too; songs take turns, one from each guest, and only you control the music; «Mostrar en grande» puts it on the TV
 - **Follow artists:** tap Seguir on their page and what they release shows up on the home screen
 - **Sync lists:** save a playlist and Auxer downloads only the songs that are missing
 - **Downloads that resume:** cancel them, retry them, and they stay pending even if you close the app
@@ -312,6 +318,8 @@ It is the least tested version: if something fails, tell us.
 **What does DJ mode do?** From the song that is playing it finds similar ones and joins them, without silences or long intros. If both tempos are close, they meet beat over beat; if not, the first one leaves with an echo and the other comes in on its beat. Turn it on from Inicio, the queue or a song's menu, and steer it with the mood, decade, genre and remix buttons. **Mezclar ya** moves to the next song on the next bar; **Bucle** and **Redoble** repeat a piece until you turn them off. Choose how long the blend is in Ajustes > Sonido.
 
 **How do I send a playlist to someone?** Open your playlist and tap the link button. On the phone you choose who gets it; on the computer it is copied, so paste it anywhere. Whoever gets it taps the link and it opens in their Auxer on Android, Windows and Linux; on a Mac, paste the link in Buscar. It holds up to 100 songs and goes through no server: the list travels inside the link.
+
+**How do I throw a party?** On Inicio tap **Modo fiesta** and then **Empezar la fiesta**. Your guests join the same WiFi, or your phone's hotspot, open the camera, point at the code and tap the link. There they search and add up to 10 songs each, which play before your queue and take turns. They cannot pause, skip or change the volume, and you remove whatever you want. If the computer asks about the network, allow it. On Android, leave the music playing if you want to turn the screen off.
 
 **How do I keep a copy of my things?** Settings > Cuentas > Copia de seguridad > **Guardar**. It holds your playlists, artists, themes and sounds, not the songs or your sessions. On the other device, in the same place, tap **Recuperar**.
 
